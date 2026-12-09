@@ -1,0 +1,1 @@
+# CANDLEMASTER Withdrawals\n\nAdmin-only payout management interface foundation. Live M-Pesa payouts are intentionally disabled until provider credentials, authorization, approvals and reconciliation are implemented.\n
